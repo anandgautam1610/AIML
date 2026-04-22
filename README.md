@@ -99,29 +99,29 @@ This project demonstrates how machine learning can be applied to solve practical
 
 Check if Python is installed:
 
-```bash
+
 python --version
-```
+
 
 ### Step 2: Install Required Libraries
 
-```bash
+
 pip install pandas scikit-learn
-```
+
 
 ### Step 3: Save the Code
 
 Save the program as:
 
-```bash
+
 injury_prediction.py
-```
+
 
 ### Step 4: Run the Program
 
-```bash
+
 python injury_prediction.py
-```
+
 
 ---
 
